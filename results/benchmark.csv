@@ -1,0 +1,4 @@
+rows,generate_s,clean_s,write_csv_s,csv_mb,write_parquet_s,parquet_mb,raw_frame_mb,peak_process_mb
+100000,0.03,0.04,0.15,5.0,0.04,2.5,4.3,188
+1000000,0.21,0.53,1.57,50.6,0.13,19.7,42.5,360
+3000000,0.69,2.1,4.55,154.0,0.34,59.0,127.6,806

@@ -1,0 +1,16 @@
+spike_size,detector,precision,recall,false_positive_rate,recall_sign_flip,recall_times_ten,recall_spike
+3,fixed_rule,0.0,0.00501,0.0,0.0,0.0,0.00023
+3,global_robust_z,0.0,0.00493,0.0,0.0,0.00069,0.00023
+3,per_sensor_robust_z,0.00139,0.00545,4e-05,0.0,0.0,0.01
+4,fixed_rule,0.0,0.00515,0.0,0.0,0.0,0.00078
+4,global_robust_z,0.0,0.005,0.0,0.0,0.00069,0.00078
+4,per_sensor_robust_z,0.00114,0.00252,4e-05,0.0,0.0,0.00616
+5,fixed_rule,0.0,0.00487,0.0,0.0,0.0,0.00206
+5,global_robust_z,0.0,0.00531,0.0,0.0,0.00069,0.00206
+5,per_sensor_robust_z,0.00104,0.00367,4e-05,0.0,0.0,0.01048
+6,fixed_rule,0.0,0.00492,0.0,0.0,0.0,0.00306
+6,global_robust_z,0.0,0.00503,0.0,0.0,0.00069,0.00306
+6,per_sensor_robust_z,0.00101,0.0009,4e-05,0.0,0.0,0.00261
+8,fixed_rule,0.0,0.00338,0.0,0.0,0.0,0.00571
+8,global_robust_z,0.0,0.00567,0.0,0.0,0.00069,0.00571
+8,per_sensor_robust_z,0.001,8e-05,4e-05,0.0,0.0,0.00023

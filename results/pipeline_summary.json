@@ -1,0 +1,18 @@
+{
+  "raw_rows": 1005000,
+  "clean_rows": 970183,
+  "quarantined": {
+    "missing_value": 20000,
+    "non_positive_value": 9817,
+    "exact_duplicate": 5000
+  },
+  "clean_data_check": {
+    "exact_duplicate": 0,
+    "conflicting_record_id": 0,
+    "invalid_sensor_id": 0,
+    "missing_timestamp": 0,
+    "invalid_status": 0,
+    "missing_value": 0,
+    "non_positive_value": 0
+  }
+}

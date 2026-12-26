@@ -1,0 +1,16 @@
+spike_size,detector,precision,recall,false_positive_rate,recall_sign_flip,recall_times_ten,recall_spike
+3,fixed_rule,1.0,0.33189,0.0,1.0,0.0,0.0001
+3,global_robust_z,1.0,0.66799,0.0,1.0,0.99951,0.0001
+3,per_sensor_robust_z,0.98339,0.75703,0.00039,1.0,1.0,0.26792
+4,fixed_rule,1.0,0.33213,0.0,1.0,0.0,0.00082
+4,global_robust_z,1.0,0.66823,0.0,1.0,0.99951,0.00082
+4,per_sensor_robust_z,0.98572,0.88215,0.00039,1.0,1.0,0.6449
+5,fixed_rule,1.0,0.33394,0.0,1.0,0.0,0.00629
+5,global_robust_z,1.0,0.67004,0.0,1.0,0.99951,0.00629
+5,per_sensor_robust_z,0.987,0.97078,0.00039,1.0,1.0,0.912
+6,fixed_rule,1.0,0.33731,0.0,1.0,0.0,0.01645
+6,global_robust_z,1.0,0.67342,0.0,1.0,0.99951,0.01645
+6,per_sensor_robust_z,0.98734,0.99659,0.00039,1.0,1.0,0.98975
+8,fixed_rule,1.0,0.34901,0.0,1.0,0.0,0.05171
+8,global_robust_z,1.0,0.68511,0.0,1.0,0.99951,0.05171
+8,per_sensor_robust_z,0.98738,0.99997,0.00039,1.0,1.0,0.9999
